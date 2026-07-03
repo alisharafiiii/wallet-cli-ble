@@ -1,0 +1,8 @@
+--- a/apps/wallet-cli/src/live-common-setup.ts
++++ b/apps/wallet-cli/src/live-common-setup.ts
+@@ export const WALLET_CLI_SUPPORTED_CRYPTO_CURRENCY_IDS: readonly CryptoCurrencyId[] = [
+   "bitcoin",
+   "ethereum",
+   "solana",
++  "base", // evm family module is already loaded — this just unlocks the base network for send/receive
+ ];
